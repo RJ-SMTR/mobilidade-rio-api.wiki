@@ -19,20 +19,19 @@ Mas ao verificar o banco de dados, há apenas as tabelas padrão do Django:
 ```psql
 myapp=# \dt
                 List of relations
-     Schema |       Name       | Type  |  Owner
-------------+------------------+-------+----------
-    public     | auth_group       | table | myapp
-    public     | auth_group_users | table | myapp
-    public     | auth_permission  | table | myapp
-    public     | auth_user        | table | myapp
-    public     | auth_user_groups | table | myapp
+    Schema     |            Name            | Type  | Owner
+‐--------------+----------------------------+-------+-------
+    public     | auth_group                 | table | myapp
+    public     | auth_group_users           | table | myapp
+    public     | auth_permission            | table | myapp
+    public     | auth_user                  | table | myapp
+    public     | auth_user_groups           | table | myapp
     public     | auth_user_user_permissions | table | myapp
-    public     | django_admin_log | table | myapp
-    public     | django_content_type | table | myapp
-    public     | django_migrations | table | myapp
-    public     | django_session   | table | myapp
+    public     | django_admin_log           | table | myapp
+    public     | django_content_type        | table | myapp
+    public     | django_migrations          | table | myapp
+    public     | django_session             | table | myapp
     (10 rows)
-    ```
 ```
 
 O correto deveria ser:
@@ -40,19 +39,19 @@ O correto deveria ser:
 ```diff
 myapp=# \dt
                 List of relations
-     Schema |       Name       | Type  |  Owner
-‐-----------+------------------+-------+----------
-    public     | auth_group       | table | myapp
-    public     | auth_group_users | table | myapp
-    public     | auth_permission  | table | myapp
-    public     | auth_user        | table | myapp
-    public     | auth_user_groups | table | myapp
+     Schema    |            Name            | Type  | Owner
+‐--------------+----------------------------+-------+-------
+    public     | auth_group                 | table | myapp
+    public     | auth_group_users           | table | myapp
+    public     | auth_permission            | table | myapp
+    public     | auth_user                  | table | myapp
+    public     | auth_user_groups           | table | myapp
     public     | auth_user_user_permissions | table | myapp
-    public     | django_admin_log | table | myapp
-    public     | django_content_type | table | myapp
-    public     | django_migrations | table | myapp
-    public     | django_session   | table | myapp
-+   public     | myapp_mymodel    | table | myapp
+    public     | django_admin_log           | table | myapp
+    public     | django_content_type        | table | myapp
+    public     | django_migrations          | table | myapp
+    public     | django_session             | table | myapp
++   public     | myapp_mymodel              | table | myapp
     (11 rows)
     ```
 ```
