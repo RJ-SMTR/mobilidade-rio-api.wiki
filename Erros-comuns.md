@@ -1,6 +1,6 @@
 ## Migrations são executadas mas não aparecem no banco de dados
 
-Exemplo:
+**Situação**:
 
 Você executou a migration corretamente, e o arquivo de migration foi criado na pasta `migrations`:
 
@@ -54,9 +54,7 @@ myapp=# \dt
     ```
 ```
 
-### Solução 1 - Remover todas as tabelas do banco de dados e recriar o SCHEMA
-
-Palavras-chave: `django não aplica migrations`, `migrations não funciona`, `tabela não aparece`, `migrations não aparece`
+**Solução - Remover todas as tabelas do banco de dados e recriar o SCHEMA**:
 
 PostgreSQL:
 
