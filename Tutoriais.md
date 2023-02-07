@@ -1,4 +1,8 @@
-## Requisitos
+## Adicionar novos códigos ao banco de dados
+
+> Fixtures serão substituídas pelo script `populate_db`.
+
+**Requisitos**:
 
 - Arquivo CSV contendo os códigos dos pontos (conforme SIGMOB) e os QRCodes associados, no seguinte formato:
 
@@ -14,7 +18,7 @@ code,stop
 
 - `kubectl` configurado com acesso ao cluster da SMTR
 
-## Como fazer
+**Como fazer**:
 
 - Execute o script indicado acima, os argumentos são conforme o seguinte:
 
@@ -56,3 +60,12 @@ Installed XX object(s) from XX fixture(s)
 ```
 
 - Pronto! Pode verificar o resultado em https://api.mobilidade.rio/qrcode
+
+
+## Remover dados do banco
+> TODO: criar um script para alterar esses dados.
+
+Passos:
+
+1. Acessar a interface do Django: https://api.mobilidade.rio/admin
+2. Alterar/remover manualmente os itens desejados

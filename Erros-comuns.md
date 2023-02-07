@@ -1,5 +1,3 @@
-# Erros comuns
-
 ## Migrations são executadas mas não aparecem no banco de dados
 
 Exemplo:

@@ -1,7 +1,9 @@
-# Visão geral
+# Como funciona
+> Em construção...
+Um tópico para explicar como funciona backend do `mobilidade.rio`.
 
+# [Tutoriais](https://github.com/RJ-SMTR/mobilidade-rio-api/wiki/Tutoriais)
+Tutoriais e exemplos de como desenvolver este servidor.
 
-# Tutoriais
-- [Como adicionar códigos ao banco de dados](Como-adicionar-códigos-ao-banco-de-dados)
-- [Como remover códigos, linhas e outros recursos do banco](Como-remover-códigos,-linhas-e-outros-recursos-do-banco)
-- [Erros comuns](Erros-comuns)
+# [Erros comuns](https://github.com/RJ-SMTR/mobilidade-rio-api/wiki/Erros-comuns)
+Lista de erros relevantes que podem ocorrer no desenvolvimento deste projeto.
