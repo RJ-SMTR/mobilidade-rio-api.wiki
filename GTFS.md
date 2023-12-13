@@ -24,10 +24,10 @@ Exemplo:
 | trip_id | route_id | trip_short_name | service_id | direction_id | shape_id | start_time |
 | --- | --- | --- | --- | --- | --- | --- |
 | t_exemplo | r_riosul | 518 | s_domingo_regular | 0 | shape_1 | 04:15:00 |
-| t_4 | r_riosul | 518 | `s_feriado` | 0 | shape_1 | 04:15:00 |
+| t_1 | r_riosul | 518 | `s_feriado` | 0 | shape_1 | 04:15:00 |
 | t_2 | r_recreio | 518 | s_domingo_regular | `1` | `shape_2` | 04:15:00 |
 | t_3 | r_riosul | 518 | s_domingo_regular | 0 | shape_1 | `15:55:00` |
-| t_1 | r_urca | `601` | s_domingo_regular | 0 | shape_1 | 04:15:00 |
+| t_4 | r_urca | `601` | s_domingo_regular | 0 | shape_1 | 04:15:00 |
 
 Portanto, é possível que uma trip varie os 4 vampos e também repita os 4 campos por ocorrer em horários diferentes.
 
