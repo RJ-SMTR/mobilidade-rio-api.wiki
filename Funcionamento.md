@@ -57,9 +57,11 @@ O GTFS gerado pela equipe de dados é armazenado regularmente no banco de dados 
 
     Para exibir trips redundantes adicione o parâmetro `show_all=true`. Exemplo: `gtfs/stop_times/trip_short_name=601,603&show_all=true`
 
-    É feito desta maneira para evitar que trips com atributos repetidos sejam exibidos no mapa, quebrando a lógica da exibição no aplicativo.
+    É feito desta maneira para evitar o envio ao aplicativo de trips com a mesma combinação de atributos, só variando o `trip_id`.
+    
+    Afinal, o aplicativo só precisa de uma trip por combinação única de atributos para renderizar as viagens no mapa.
 
-    > [Nesta seção](https://github.com/RJ-SMTR/mobilidade-rio-api/wiki/GTFS#trips-redundantes) há uma explicação do motivo de trips repetirem esses atributos e se tornarem redundantes.
+    > O motivo de haver trips redundantes é explicado [nesta seção](https://github.com/RJ-SMTR/mobilidade-rio-api/wiki/GTFS#trips-redundantes).
 
   - Ao filtrar por `stop_id` é aplicada a seguinte regra:
     - Se o primeiro `stop_id` passado como argumento for uma estação (`location_type = 1`), retorna apenas os stops que são plataformas.

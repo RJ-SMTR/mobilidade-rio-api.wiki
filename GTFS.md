@@ -9,15 +9,15 @@ Explicações teóricas relevantes para este projeto
 
 #### Trips redundantes
 
-Trips redundantes são trips que apesar de possuírem um `trip_id` único, podem repetir os campos:
+"Trips redundantes" significa que são trips redundantes para uma parte da lógica do aplicativo, pois ignoramos a relação entre trips e frequencies (porém na lógica do GTFS elas não são redundantes). São trips que apesar de possuírem um `trip_id` único, podem repetir a combinação dos campos:
 - `trip_short_name`
 - `service_id`
 - `direction_id`
 - `shape_id`
 
-Isto ocorre pois trips com as mesmas propriedades (trips redundantes) podem ocorrer em horários diferentes (`frequencies.start_time`).
+Isto ocorre pois essas trips podem ocorrer em horários diferentes (`frequencies.start_time`).
 
-Em outras palavras, trips com o mesmo `trip_short_name` pode ocorrer em dias diferentes (`service_id`), bem como em sentidos (`direction_id`), trajetórias (`shape_id`) e horários (`frequencies.start_time`) diferentes.
+Além da combinação desses 4 campos se repetir, esses campos também podem variar entre si. Pois diferentes `trip_short_name` podem ocorrer em dias diferentes (`service_id`), bem como em sentidos (`direction_id`), trajetórias (`shape_id`) e horários (`frequencies.start_time`) diferentes. Por isso faz sentido cada trip ter um id único mas repetir todos os demais campos da tabela.
 
 Exemplo:
 
@@ -29,7 +29,7 @@ Exemplo:
 | t_3 | r_riosul | 518 | s_domingo_regular | 0 | shape_1 | `15:55:00` |
 | t_4 | r_urca | `601` | s_domingo_regular | 0 | shape_1 | 04:15:00 |
 
-Portanto, é possível que uma trip varie os 4 vampos e também repita os 4 campos por ocorrer em horários diferentes.
+Portanto, é possível que uma trip varie os 4 campos e também repita os 4 campos por ocorrer em horários diferentes.
 
 ## Referências
 
